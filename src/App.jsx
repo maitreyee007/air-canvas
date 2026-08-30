@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { FilesetResolver, HandLandmarker } from '@mediapipe/tasks-vision'
+import { SpeedInsights } from '@vercel/speed-insights/react'
 import './App.css'
 
 const MODEL_URL =
@@ -615,6 +616,7 @@ function App() {
           </div>
         </aside>
       </main>
+      <SpeedInsights />
     </div>
   )
 }
